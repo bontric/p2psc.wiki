@@ -2,7 +2,7 @@
 This example can be run on an arbitrary number of nodes. Change the names (setName) and `freq` for every node. Every second, a simple sine wave sound should be played on nodes, one after another.
 
 
-```
+```sc
 (
 p = P2PSC();
 p.setName("Alice"); // set your name accordingly
