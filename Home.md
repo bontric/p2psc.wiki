@@ -1,4 +1,3 @@
-# P2PSC
 # p2psc 
 
 p2psc -- short for "Peer 2 Peer Sound Control" -- is an OSC path registry and message routing tool. After running `p2psc`, you can send it OSC messages to receive information about other "peers" (people also running the p2psc application) in you *local* network. Additionally, you can send OSC messages to forward messages to these peers, or a group of peers, by using their name, or the name of a group, in the OSC path. While `p2psc` is a standalone application, it can be fully configured using OSC messages. This allows any OSC-capable application to communicate with `p2psc` and participants in the network. 
